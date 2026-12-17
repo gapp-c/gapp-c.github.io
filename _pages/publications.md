@@ -28,7 +28,8 @@ In this paper, we present a conclusive detection of rotational modulations of WA
 
 [SciX](https://scixplorer.org/abs/2026NatAs..10.1323G/abstract)  
 [MPIA's press release](https://www.mpia.de/news/science/2026-04-wasp-121-b?c=5313826)  
-[Talk slides (presented at Exoplanets 6)](https://doi.org/10.5281/zenodo.21218221)
+[Talk slides (presented at Exoplanets 6)](https://doi.org/10.5281/zenodo.21218221)  
+[Patzer award for this paper](https://www.mpia.de/6492809/2026_11_Patzer_Awards_EN?c=5313826)
 
 WASP-121b's transmission spectrum observed with JWST/NIRSpec G395H reveals thermal dissociation and SiO in the atmosphere ([2025, AJ 169 341](https://doi.org/10.3847/1538-3881/ad9c6e))
 ----------------------------------------------------------------------------
